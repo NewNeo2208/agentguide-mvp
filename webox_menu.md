@@ -1,4 +1,4 @@
-# WeBox Menu — December 23, 2026
+# WeBox Menu — December 24, 2026
 
 **Order cutoff:** Lunch 10:00 AM PST / Dinner 3:00 PM PST
 
@@ -10,4 +10,4 @@
 - $5.95
 
 ---
-_Scraped on 2026-12-23 20:19 PST_
+_Scraped on 2026-12-24 20:22 PST_
